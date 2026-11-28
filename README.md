@@ -1,3 +1,3 @@
 # LOLPVP website
 
-play.lolpvp.net - https://lolpvp.net
+lolpvp.net - https://lolpvp.net
