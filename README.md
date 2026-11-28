@@ -1,3 +1,3 @@
 # LOLPVP website
 
-play.lolpvp.net - served by GitHub Pages.
+play.lolpvp.net - https://lolpvp.net
